@@ -21,5 +21,5 @@ python -m pip install yfinance matplotlib pandas
 
 Run
 
-python stock_market.py
+python program.py
 
